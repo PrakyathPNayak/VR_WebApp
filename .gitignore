@@ -14,3 +14,14 @@ Shared/
 main.exe
 .venv/
 opus-1.1.2.tar.gz
+
+# Compiled binaries and executables
+*.exe
+*.dll
+*.so
+*.dylib
+execs/*.exe
+
+# Environment files
+.env
+.env.*

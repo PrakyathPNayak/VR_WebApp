@@ -94,6 +94,8 @@ go build -o vrserver
 
 > 🔐 Ensure you're serving over `localhost` or HTTPS for Web Crypto API compatibility.
 
+> 📦 **Note:** Prebuilt executables and compiled binaries are intentionally excluded from git history. Distribute any prebuilt binaries via **GitHub Releases** rather than committing them to the repository.
+
 ### 3. Create and edit your env files
 
 Though there are default options, I recommend the user to create their own config for security and compatibility purposes
